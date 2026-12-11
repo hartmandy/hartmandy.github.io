@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mandy Hartman · Software Engineer</title>
+  <meta name="description" content="Mandy Hartman is a software engineer who works across the stack, strongest in frontend, product, UX and accessibility.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fbfaf7; --fg: #1c1b19; --muted: #5f5b53; --rule: #e4e0d8; --accent: #2f5d50;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #161514; --fg: #ece9e3; --muted: #a39e94; --rule: #2e2c29; --accent: #8cc3b1; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+    header { display: flex; gap: 1.25rem; align-items: center; margin-bottom: 2rem; }
+    header img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: none; }
+    h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; }
+    .role { color: var(--muted); margin: .25rem 0 0; }
+    h2 {
+      font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+      margin: 2.5rem 0 .75rem; padding-top: 1.5rem; border-top: 1px solid var(--rule);
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+    ul.list { list-style: none; padding: 0; margin: 0; }
+    ul.list li { margin-bottom: 1rem; }
+    .title { font-weight: 600; }
+    .meta { color: var(--muted); font-size: .9rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: 0; list-style: none; }
+    footer { color: var(--muted); font-size: .85rem; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="mandy.png" alt="Mandy Hartman">
+      <div>
+        <h1>Mandy Hartman</h1>
+        <p class="role">Software engineer · Frontend, product &amp; accessibility</p>
+      </div>
+    </header>
+
+    <p>I'm a software engineer with five years of shipping production web and mobile apps. I work across the whole stack, from React and React Native interfaces to backend services and cloud infrastructure on AWS, GCP and Azure. I'm strongest where engineering meets the people using it: frontend, product, UX and accessibility.</p>
+    <p>I'm currently an AI Engineer at Shift. I lead UX, product design and accessibility for <a href="https://greenlightbyshift.com">Greenlight</a>, an enterprise platform for deploying and governing AI-built apps, and I build across the stack.</p>
+
+    <ul class="links">
+      <li><a href="https://github.com/hartmandy">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/hartmandy">LinkedIn</a></li>
+      <li><a href="mailto:mandyhartmandev@gmail.com">Email</a></li>
+      <li><a href="resume.pdf">Resume (PDF)</a></li>
+    </ul>
+
+    <h2>Selected work</h2>
+    <ul class="list">
+      <li>
+        <a class="title" href="https://greenlightbyshift.com">Greenlight</a>
+        <span class="meta">· Shift · UX, accessibility, full stack</span><br>
+        An enterprise platform for deploying and governing AI-built apps in customers' own clouds. I built its design system and lead accessibility across the product, its AI tooling and the apps it generates, including WCAG 2.2 AA audits and VPAT documentation.
+      </li>
+      <li>
+        <a class="title" href="https://walden.so">Walden</a>
+        <span class="meta">· Virtu Studios · developer</span><br>
+        Product discovery for teams that build with coding agents. It finds recurring problems in customer feedback platforms and helps teams scope them into Shape Up-style pitches, with no-gos and rabbit holes, before handing them to engineers or an agent.
+      </li>
+      <li>
+        <a class="title" href="https://github.com/hartmandy/bramble">Bramble</a>
+        <span class="meta">· React Native, Expo, React Router, Firebase</span><br>
+        Case management for wildlife rehabilitators. The iOS/Android app and the web app share one Firebase backend.
+      </li>
+      <li>
+        <a class="title" href="https://github.com/hartmandy/owen-app">Owen</a>
+        <span class="meta">· React Native, Expo, SQLite, Firestore</span><br>
+        A pet care app for iOS and Android. It stores data on the device first and syncs it to Firestore.
+      </li>
+      <li>
+        <a class="title" href="https://juniper.wiki">Juniper</a>
+        <span class="meta">· Next.js, Tailwind</span><br>
+        A collaborative wiki platform for the wildlife rehabilitation community.
+      </li>
+      <li>
+        <a class="title" href="https://vinyl.exchange">Vinyl Exchange</a>
+        <span class="meta">· TypeScript</span><br>
+        A marketplace for buying and selling vinyl records.
+      </li>
+      <li>
+        <a class="title" href="https://apps.apple.com/us/app/sports-card-investor/id1533690124">Sports Card Investor</a> &amp; <a class="title" href="https://apps.apple.com/us/app/market-movers/id1561027917">Market Movers</a>
+        <span class="meta">· CardsHQ · React Native, Expo</span><br>
+        Complete rebuilds of both iOS and Android apps, with a new design system of shared components used across the company's apps. I also architected an internal React and TypeScript data-ingestion dashboard that imported 7M+ records in under two months.
+      </li>
+      <li>
+        <a class="title" href="https://www.jenzabar.com/product/chatbot">Jenzabar Chatbot</a>
+        <span class="meta">· Jenzabar · React, TypeScript</span><br>
+        An AI chatbot that helps college students find answers. On the chatbot team, I led the rebuild of its admin dashboard and pushed accessibility across the product.
+      </li>
+      <li>
+        <a class="title" href="https://bmcyearbook.org">BMC Yearbook</a>
+        <span class="meta">· Remix, TypeScript · acquired 2024</span><br>
+        I founded and built this public archive platform end to end. Its record-validation system reconciles 10,000+ records from several institutions.
+      </li>
+    </ul>
+
+    <h2>Experience</h2>
+    <ul class="list">
+      <li><span class="title">Shift</span>, AI Engineer <span class="meta">· 2026–now</span></li>
+      <li><span class="title">Virtu Studios</span>, Software Engineer <span class="meta">· 2022–now</span></li>
+      <li><span class="title">CardsHQ</span>, Frontend Engineer <span class="meta">· 2025</span></li>
+      <li><span class="title">Jenzabar</span>, Frontend Engineer <span class="meta">· 2023–2024</span></li>
+      <li><span class="title">BMC Yearbook</span>, Founder &amp; Full-Stack Engineer <span class="meta">· 2022–2023</span></li>
+      <li><span class="title">Earlier</span>: data modeling, databases and UX research for universities and museums <span class="meta">· 2012–2021</span></li>
+    </ul>
+
+    <footer>Charlottesville, VA · Open to remote</footer>
+  </main>
+</body>
+</html>
